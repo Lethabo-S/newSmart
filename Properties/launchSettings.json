@@ -1,0 +1,13 @@
+{
+  "profiles": {
+    "DelvinsmartWebAPI": {
+      "commandName": "Project",
+      "launchBrowser": true,
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development",
+        "Jwt__SigningKey": "Delvinsmart-development-only-signing-key-2025"
+      },
+      "applicationUrl": "https://localhost:53546;http://localhost:53547"
+    }
+  }
+}
